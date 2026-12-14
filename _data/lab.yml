@@ -4,6 +4,18 @@ name_ko: 이론신경과학 & 계산의학 연구실
 host: DGIST Electrical Engineering and Computer Science
 host_ko: DGIST 전기전자컴퓨터공학과
 
+# 연락처 (Contact 페이지, 푸터)
+pi: Chang-Eop Kim
+pi_ko: 김창업
+pi_degrees: KMD, Ph.D.
+email: eopchang@dgist.ac.kr
+tel: "+82-53-785-6346"
+fax: "+82-53-785-6309"
+address_en: E7-L08, DGIST, 333 Techno Jungang-daero, Hyeonpung-eup, Dalseong-gun, Daegu 42988, Korea
+address_ko: (42988) 대구광역시 달성군 현풍읍 테크노중앙대로 333 DGIST E7(컨실리언스홀) L08호
+lat: 35.706396
+lng: 128.455549
+
 # 대문(홈 첫 화면)
 hero_question: What are the principles of intelligence?
 hero_note: >-

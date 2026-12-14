@@ -13,9 +13,10 @@ description: Contact the NeuroAI Research Group at DGIST.
   <div class="contact__info">
     <p class="contact__lab">{{ lab.name_full }}<br><span>{{ lab.host }}</span></p>
     <dl class="contact__list">
-      <div><dt>P.I.</dt><dd>{{ lab.pi }} <span lang="ko">{{ lab.pi_ko }}</span></dd></div>
+      <div><dt>P.I.</dt><dd>{{ lab.pi }}{% if lab.pi_degrees %}, {{ lab.pi_degrees }}{% endif %} <span lang="ko">{{ lab.pi_ko }}</span></dd></div>
       <div><dt>E-mail</dt><dd><a href="mailto:{{ lab.email }}">{{ lab.email }}</a></dd></div>
       <div><dt>Tel</dt><dd><a href="tel:{{ lab.tel | remove: '-' }}">{{ lab.tel }}</a></dd></div>
+      {% if lab.fax %}<div><dt>Fax</dt><dd>{{ lab.fax }}</dd></div>{% endif %}
       <div><dt>Address</dt><dd>{{ lab.address_en }}<br><span lang="ko">{{ lab.address_ko }}</span></dd></div>
     </dl>
     <a class="btn" href="https://www.google.com/maps/search/?api=1&query={{ lab.lat }},{{ lab.lng }}" target="_blank" rel="noopener">Google 지도에서 열기</a>
