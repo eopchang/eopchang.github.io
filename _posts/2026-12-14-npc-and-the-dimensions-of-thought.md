@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 석궁 파는 NPC와 사고 공간의 차원(dimension)
-date: 2026-12-14 21:00:00 +0900
+date: 2026-12-14 09:00:00 +0900
 prose: true
 excerpt_text: 최근 한 인터뷰에서 일론이 ‘석궁 파는 NPC 같은 사람들’ 이야기를 했습니다. 이 이야기를 사고가 이루어지는 공간의 자유도와 차원이라는 측면에서 생각해 봅시다.
 cover: /assets/img/blog/npc-and-the-dimensions-of-thought/cover.webp
