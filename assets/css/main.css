@@ -682,6 +682,15 @@ img.on-dark { filter: invert(.92) hue-rotate(180deg) contrast(1.05); }
 .post-shot { display: block; border-radius: 2px; overflow: hidden; background: #0a0a0a; }
 .post-shot img { display: block; width: 100%; height: auto; transition: transform 1s var(--ease); }
 .post-shot:hover img { transform: scale(1.02); }
+.post__body--prose p { margin-bottom: 1.15em; }
+.post-quote { margin: 2.2em 0; padding: 2px 0 2px 24px; border-left: 1px solid var(--accretion); }
+.post__body .post-quote p { font-family: var(--serif-ko); font-size: 17.5px; line-height: 1.85; color: var(--corona); margin: 0 0 .9em; }
+.post__body .post-quote p:last-child { margin-bottom: 0; }
+.post-quote footer { margin-top: 14px; font-size: 14px; color: var(--dust); }
+.post-figure { margin: 2.6em 0; }
+.post-figure .post-shot { background: #fff; }
+.post-figure img { height: auto; }
+.post-figure figcaption { margin-top: 14px; font-size: 14.5px; line-height: 1.75; color: var(--dust); }
 .post-video { position: relative; aspect-ratio: 16 / 9; margin: 2em 0; }
 .post-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 3px; }
 

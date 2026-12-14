@@ -7,7 +7,7 @@ page_id: post
     <p class="post__date"><a href="{{ '/blog/' | relative_url }}">Blog</a><span aria-hidden="true">/</span><time datetime="{{ page.date | date: '%Y-%m' }}">{{ page.date | date: '%Y년 %-m월' }}</time></p>
     <h1 class="post__title">{{ page.title }}</h1>
   </header>
-  <div class="post__body wrap">
+  <div class="post__body wrap{% if page.prose %} post__body--prose{% endif %}">
     {{ content }}
   </div>
   <nav class="post__pager wrap" aria-label="다른 글">
