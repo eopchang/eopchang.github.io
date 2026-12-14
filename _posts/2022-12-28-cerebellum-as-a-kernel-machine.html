@@ -5,6 +5,9 @@ date: 2022-12-28 09:00:00 +0900
 excerpt_text: 전체 뇌세포의 절반 이상을 차지하고 있는 소뇌 granule cell 들은 mossy fiber input을 고차원으로 expansion함으로써(저차원 정보를 고차원으로 transform함으로써) 효과적으로 정보를 처리하고 있다고 볼 수 있는데, 이 과정이 단순히…
 cover: /assets/img/blog/cerebellum-as-a-kernel-machine/01-t.webp
 ---
+<div class="post-gallery single">
+  <a class="post-shot" href="{{ '/assets/img/blog/cerebellum-as-a-kernel-machine/01.webp' | relative_url }}" data-lightbox="post"><img src="{{ '/assets/img/blog/cerebellum-as-a-kernel-machine/01-t.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
+</div>
 <p>전체 뇌세포의 절반 이상을 차지하고 있는 소뇌 granule cell 들은 mossy fiber input을 고차원으로 expansion함으로써(저차원 정보를 고차원으로 transform함으로써) 효과적으로 정보를 처리하고 있다고 볼 수 있는데, 이 과정이 단순히 무작위 연결을 통해 고차원공간을 활용하는 정도가 아니라, kernel machine처럼 작동함으로써 사실상 무한차원을 효과적으로 다루고 있는 것이라는 가설을, 약간의 시뮬레이션 결과와 함께 perspective 형식으로 출판했습니다.</p>
 <p>granule cell 하나 하나가 진화/발달 단계에서 경험한 특정 형태의 인풋자극패턴에에 gaussian 모양으로 튜닝되어있다면, 이미 소뇌의 구조가 특정샘플을 'memorizing'함으로써 무한차원을 다룰수 있는 커널 머신의 구조가 된다는 관점을 제안했고, 그렇다면 어떤 기준으로 샘플이 선택될것이냐(granule cell이 아무리 많아도, 기계학습과 같이 모든 훈련샘플들(=진화와 발달단계에서 경험한 모든 인풋패턴)에 대한 커널을 만들수는 없을 것이므로)에 대한 질문을 던지고 몇가지 시뮬레이션을 수행해보았습니다.</p>
 <p>그 과정에서 예상치 못했던 통찰들도 얻을 수 있었고, 무엇보다도 (지금 우리는 그렇게 하지 못했지만) 구체적인 실험결과를 통해 확인해나갈 수 있는 새로운 질문, 그 질문을 던질 수 있는 새로운 관점을 얻게 되었다고 생각합니다.</p>
@@ -17,6 +20,6 @@ cover: /assets/img/blog/cerebellum-as-a-kernel-machine/01-t.webp
 <p>사실 커널 머신이면서 동시 에 OOO 구조를 띤다는 큰 그림으로 모델을 만들어왔는데, OOO 구조에 대한 연구는 실험적 검증 연구와 함께 오리지날 페이퍼로 투고하기 위해 writing 중입니다.</p>
 <p>아마도 내년엔 나도 당당한 소뇌연구자...</p>
 <p>꺾이지 않는 마음과 열정과 낭만으로 논문을 완성시킨, 그리고 또 다음 논문을 작업중인 1저자에게 진심으로 감탄과 감사를.</p>
-<div class="post-gallery single">
-  <a class="post-shot" href="{{ '/assets/img/blog/cerebellum-as-a-kernel-machine/01.webp' | relative_url }}" data-lightbox="post"><img src="{{ '/assets/img/blog/cerebellum-as-a-kernel-machine/01-t.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
+<div class="post-gallery">
+  <a class="post-shot" href="{{ '/assets/img/blog/cerebellum-as-a-kernel-machine/02.webp' | relative_url }}" data-lightbox="post"><img src="{{ '/assets/img/blog/cerebellum-as-a-kernel-machine/02-t.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
 </div>
