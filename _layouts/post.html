@@ -6,6 +6,7 @@ page_id: post
   <header class="post__head wrap">
     <p class="post__date"><a href="{{ '/blog/' | relative_url }}">Blog</a><span aria-hidden="true">/</span><time datetime="{{ page.date | date: '%Y-%m' }}">{{ page.date | date: '%Y년 %-m월' }}</time></p>
     <h1 class="post__title">{{ page.title }}</h1>
+    {% if page.subtitle %}<p class="post__subtitle">{{ page.subtitle }}</p>{% endif %}
   </header>
   <div class="post__body wrap{% if page.prose %} post__body--prose{% endif %}">
     {{ content }}
