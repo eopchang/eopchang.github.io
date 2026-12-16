@@ -6,7 +6,7 @@ page_id: blog
 permalink: /blog/
 description: Notes by Chang-Eop Kim on NeuroAI, the cerebellum, consciousness and Korean medicine.
 ---
-{% include page-head.html lede="NeuroAI, 소뇌, 의식, 그리고 한의학에 대한 김창업 교수의 생각들." %}
+{% include page-head.html %}
 {% assign by_year = site.posts | group_by_exp: 'p', "p.date | date: '%Y'" %}
 
 <div class="wrap blog-index">
