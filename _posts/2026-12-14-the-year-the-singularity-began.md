@@ -1,10 +1,16 @@
 ---
 layout: post
-title: 우리가 알던 학문하던 방식의 종말-이제 어디로 가는걸까요
+title: "우리가 알던 학문하던 방식의 종말"
+subtitle: "이제 어디로 가는걸까요"
+cover: /assets/img/blog/the-year-the-singularity-began/01-t.webp
 date: 2026-12-14 21:00:00 +0900
 prose: true
 excerpt_text: 2026년은 특이점이 시작된 해로 기록될 것 같습니다. 사람들이 생각하던 ‘세기말’적 감각을 2000년이 한참 지난 지금 시점에, 우리 모두 점차 명료하게 느끼기 시작하는 것 같습니다.
 ---
+<div class="post-gallery single">
+  <a class="post-shot" href="{{ '/assets/img/blog/the-year-the-singularity-began/01.webp' | relative_url }}" data-lightbox="post"><img src="{{ '/assets/img/blog/the-year-the-singularity-began/01-t.webp' | relative_url }}" alt="펼쳐진 책 왼쪽 페이지에서 도서관과 대학 건물, 아치 회랑이 솟아 있고, 붉은 길을 따라 책을 든 사람이 걸어가는 사이 오른쪽 페이지의 종이들이 흩날리며 새 떼가 되어 날아가는 판화풍 그림" loading="lazy" decoding="async"></a>
+</div>
+
 2026년은 특이점이 시작된 해로 기록될 것 같습니다.
 
 1999년을 살아봤고, 사람들이 세기말 운운하며 떠드는 이야기를 불안하고 두려우면서도, 묘하게 흥분되고, 한편으로 설레는 마음으로 들으며 기대했지만 생각보다 별일은 없었던 것 같습니다. 연도 뒷자리 코딩하는 문제로 큰 혼란이 올지도 모른다고 우려들 했는데 아무일 없었습니다. 사회시스템은 2000년 들어서도 그대로였죠.
