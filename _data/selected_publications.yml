@@ -1,4 +1,8 @@
 # 홈 화면 'Selected papers' 목록 (CV의 Selected Publications 기준, 위에서부터 순서대로 표시)
+- title: 'Identifying features that shape perceived consciousness in LLM-based AI: A quantitative study of human responses'
+  venue: Computers in Human Behavior Reports
+  year: 2026
+  url: https://doi.org/10.1016/j.chbr.2025.100901
 - title: A normative principle governing memory transfer in cerebellar motor learning
   venue: Nature Communications
   year: 2025
@@ -7,10 +11,6 @@
   venue: Journal of Advanced Research
   year: 2025
   url: https://www.sciencedirect.com/science/article/pii/S2090123224006180
-- title: 'Identifying features that shape perceived consciousness in LLM-based AI: A quantitative study of human responses'
-  venue: Computers in Human Behavior Reports
-  year: 2025
-  url: https://doi.org/10.1016/j.chbr.2025.100901
 - title: 'Individualized Diagnosis and Prescription in Traditional Medicine: Decision-Making Process Analysis and Machine Learning-Based Analysis Tool Development'
   venue: The American Journal of Chinese Medicine
   year: 2022
